@@ -1,5 +1,5 @@
 from astropy.modeling.functional_models import Gaussian1D
-from pahfit.component_models import BlackBody1D
+from pahfit.fitters.ap_components import BlackBody1D
 
 import numpy as np
 
@@ -26,7 +26,7 @@ def pah_feature_strength(ampl, fwhm, x_0):
     Returns
     -------
     strength : float
-        PAH feature strength in W/m^2/Hz units.
+        PAH feature strength in W/m^2 units.
 
     """
 
